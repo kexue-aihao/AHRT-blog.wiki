@@ -12,4 +12,12 @@
     
     CN2骨干网:AS4809
     
+AS4134 CHINANET China Telecom 163 Backbone Network:
+
+    国内宽带业务范围:
+    
+    普通家宽,商宽,政企宽带
+    
+    海外加速专有业务:
+    
 ------------------
